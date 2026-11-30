@@ -1,3 +1,5 @@
+
+
 // Adaptive Apparel Catalog & Garment Data for AdaptiveStyle AI (Track 5: Fashion for People)
 // Team: KalVibers (M. Venkata Durga Lakshmi, M. Lakshmi Pavani, Godasu Sai Vardhan, Y. Divya Sri)
 
@@ -255,7 +257,7 @@ export const CATALOG_ITEMS = [
     price: 54.00,
     rating: 4.9,
     reviewCount: 142,
-    image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1578587018452-892bacefd3f2?auto=format&fit=crop&w=800&q=80',
     description: 'Ultra-gentle viscose bamboo lounge set crafted with 100% external flat-lock stitching, thermal regulating weave, and tag-free design.',
     mechanisms: ['External Flat-Lock Seams', 'Zero Interior Tags', 'Ultra-Wide Neck Opening', 'Elastic Waistband'],
     accessibilityScore: 95,
